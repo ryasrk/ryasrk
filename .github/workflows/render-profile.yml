@@ -1,4 +1,4 @@
-name: Print profile report
+name: Render JRPG profile
 
 on:
   schedule:
@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["scripts/**", ".github/workflows/print-report.yml"]
+    paths: ["scripts/**", ".github/workflows/render-profile.yml"]
 
 permissions:
   contents: write
@@ -19,7 +19,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Print report and punch cards
+      - name: Render scenes
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/generate_profile.py ryasrk llm.asm turboquant-x dsh-awesome-skills BackgroundRemoval
@@ -28,4 +28,4 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add assets
-          git diff --cached --quiet || (git commit -m "Re-run profile report" && git push)
+          git diff --cached --quiet || (git commit -m "Save game: refresh profile scenes" && git push)
