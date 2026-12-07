@@ -47,17 +47,17 @@
 ### 🚀 Featured projects
 
 <p align="center">
-  <a href="https://github.com/ryasrk/llm.asm"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ryasrk&repo=llm.asm&theme=tokyonight&hide_border=true" alt="llm.asm" /></a>
-  <a href="https://github.com/ryasrk/turboquant-x"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ryasrk&repo=turboquant-x&theme=tokyonight&hide_border=true" alt="turboquant-x" /></a>
-  <a href="https://github.com/ryasrk/dsh-awesome-skills"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ryasrk&repo=dsh-awesome-skills&theme=tokyonight&hide_border=true" alt="dsh-awesome-skills" /></a>
-  <a href="https://github.com/ryasrk/BackgroundRemoval"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ryasrk&repo=BackgroundRemoval&theme=tokyonight&hide_border=true" alt="BackgroundRemoval" /></a>
+  <a href="https://github.com/ryasrk/llm.asm"><img src="https://github-readme-stats.hackclub.dev/api/pin/?username=ryasrk&repo=llm.asm&theme=tokyonight&hide_border=true" alt="llm.asm" /></a>
+  <a href="https://github.com/ryasrk/turboquant-x"><img src="https://github-readme-stats.hackclub.dev/api/pin/?username=ryasrk&repo=turboquant-x&theme=tokyonight&hide_border=true" alt="turboquant-x" /></a>
+  <a href="https://github.com/ryasrk/dsh-awesome-skills"><img src="https://github-readme-stats.hackclub.dev/api/pin/?username=ryasrk&repo=dsh-awesome-skills&theme=tokyonight&hide_border=true" alt="dsh-awesome-skills" /></a>
+  <a href="https://github.com/ryasrk/BackgroundRemoval"><img src="https://github-readme-stats.hackclub.dev/api/pin/?username=ryasrk&repo=BackgroundRemoval&theme=tokyonight&hide_border=true" alt="BackgroundRemoval" /></a>
 </p>
 
 ### 📊 GitHub stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ryasrk&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ryasrk&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top languages" />
+  <img height="170" src="https://github-readme-stats.hackclub.dev/api?username=ryasrk&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.hackclub.dev/api/top-langs/?username=ryasrk&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top languages" />
 </p>
 
 <p align="center">
@@ -65,11 +65,11 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ryasrk&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" width="100%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ryasrk&theme=tokyonight" alt="Profile summary" width="100%" />
 </p>
 
 ### 🏆 Trophies
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=ryasrk&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1&column=7" alt="Trophies" />
+  <img src="https://github-trophies.vercel.app/?username=ryasrk&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1&column=7" alt="Trophies" />
 </p>
