@@ -148,8 +148,8 @@
 <line x1="54" y1="14" x2="54" y2="1306" stroke="#bdb7a0" stroke-width="1" stroke-dasharray="1 3"/>
 <line x1="888.0" y1="14" x2="888.0" y2="1306" stroke="#bdb7a0" stroke-width="1" stroke-dasharray="1 3"/>
 <g filter="url(#ink)">
-<text class="t p" style="animation-delay:0.30s" x="84" y="61" textLength="709.8" lengthAdjust="spacing" xml:space="preserve">        ****A  START  JOB61102  RYASRK  ROOM GH01  9.22.22 AM 07 DEC 26  PRT1  START  A****</text>
-<text class="t p" style="animation-delay:0.42s" x="84" y="78" textLength="709.8" lengthAdjust="spacing" xml:space="preserve">        ****A  START  JOB61102  RYASRK  ROOM GH01  9.22.22 AM 07 DEC 26  PRT1  START  A****</text>
+<text class="t p" style="animation-delay:0.30s" x="84" y="61" textLength="709.8" lengthAdjust="spacing" xml:space="preserve">        ****A  START  JOB61102  RYASRK  ROOM GH01  9.22.37 AM 07 DEC 26  PRT1  START  A****</text>
+<text class="t p" style="animation-delay:0.42s" x="84" y="78" textLength="709.8" lengthAdjust="spacing" xml:space="preserve">        ****A  START  JOB61102  RYASRK  ROOM GH01  9.22.37 AM 07 DEC 26  PRT1  START  A****</text>
 <text class="t p" style="animation-delay:0.66s" x="84" y="112" textLength="741.0" lengthAdjust="spacing" xml:space="preserve">   RRRRRRRRRRRR    YY          YY      AAAAAA        SSSSSSSSSS    RRRRRRRRRRRR    KK        KK</text>
 <text class="t p" style="animation-delay:0.78s" x="84" y="129" textLength="741.0" lengthAdjust="spacing" xml:space="preserve">   RRRRRRRRRRRR    YY          YY      AAAAAA        SSSSSSSSSS    RRRRRRRRRRRR    KK        KK</text>
 <text class="t p" style="animation-delay:0.90s" x="84" y="146" textLength="725.4" lengthAdjust="spacing" xml:space="preserve">   RR          RR    YY      YY      AA      AA    SS          SS  RR          RR  KK      KK</text>
@@ -167,8 +167,8 @@
 <text class="t p" style="animation-delay:2.46s" x="84" y="367" textLength="491.4" lengthAdjust="spacing" xml:space="preserve">                                    R Y A S  R A F I  K A R I M</text>
 <text class="t p" style="animation-delay:2.70s" x="84" y="401" textLength="624.0" lengthAdjust="spacing" xml:space="preserve">                    MACHINE LEARNING  *  DEEP LEARNING  *  LARGE LANGUAGE MODELS</text>
 <text class="t p" style="animation-delay:2.82s" x="84" y="418" textLength="592.8" lengthAdjust="spacing" xml:space="preserve">                       COMPUTER VISION  *  NLP  *  GPU KERNELS  *  AI AGENTS</text>
-<text class="t p" style="animation-delay:3.06s" x="84" y="452" textLength="709.8" lengthAdjust="spacing" xml:space="preserve">        ****A  START  JOB61102  RYASRK  ROOM GH01  9.22.22 AM 07 DEC 26  PRT1  START  A****</text>
-<text class="t p" style="animation-delay:3.18s" x="84" y="469" textLength="709.8" lengthAdjust="spacing" xml:space="preserve">        ****A  START  JOB61102  RYASRK  ROOM GH01  9.22.22 AM 07 DEC 26  PRT1  START  A****</text>
+<text class="t p" style="animation-delay:3.06s" x="84" y="452" textLength="709.8" lengthAdjust="spacing" xml:space="preserve">        ****A  START  JOB61102  RYASRK  ROOM GH01  9.22.37 AM 07 DEC 26  PRT1  START  A****</text>
+<text class="t p" style="animation-delay:3.18s" x="84" y="469" textLength="709.8" lengthAdjust="spacing" xml:space="preserve">        ****A  START  JOB61102  RYASRK  ROOM GH01  9.22.37 AM 07 DEC 26  PRT1  START  A****</text>
 <text class="t" x="84" y="554" textLength="756.6" lengthAdjust="spacing" xml:space="preserve">RYASRK.PROFILE.REPORT               OPERATOR PROFILE REPORT                             PAGE 0001</text>
 <text class="t" x="84" y="571" textLength="772.2" lengthAdjust="spacing" xml:space="preserve">PGM=PRF001  RUN 07 DEC 26 09.22 UTC                                                     LEVEL 26.12</text>
 <text class="t" x="84" y="588" textLength="780.0" lengthAdjust="spacing" xml:space="preserve">----------------------------------------------------------------------------------------------------</text>
@@ -186,7 +186,7 @@
 <text class="t" x="84" y="809" textLength="460.2" lengthAdjust="spacing" xml:space="preserve">   OPERATIONS .......... DOCKER  LINUX  GIT  GITHUB ACTIONS</text>
 <text class="t" x="84" y="843" textLength="132.6" lengthAdjust="spacing" xml:space="preserve">3. JOB STATISTICS</text>
 <text class="t" x="84" y="860" textLength="748.8" lengthAdjust="spacing" xml:space="preserve">   STARS EARNED ............................ 12     PUBLIC REPOSITORIES ..................... 27</text>
-<text class="t" x="84" y="877" textLength="748.8" lengthAdjust="spacing" xml:space="preserve">   CONTRIBUTIONS, 52 WEEKS .............. 1,312     PULL REQUESTS ........................... 69</text>
+<text class="t" x="84" y="877" textLength="748.8" lengthAdjust="spacing" xml:space="preserve">   CONTRIBUTIONS, 52 WEEKS .............. 1,313     PULL REQUESTS ........................... 25</text>
 <text class="t" x="84" y="894" textLength="748.8" lengthAdjust="spacing" xml:space="preserve">   CURRENT STREAK ...................... 1 DAYS     LONGEST STREAK ..................... 14 DAYS</text>
 <text class="t" x="84" y="928" textLength="491.4" lengthAdjust="spacing" xml:space="preserve">4. LANGUAGE UTILIZATION  (BYTES OF SOURCE, PUBLIC REPOSITORIES)</text>
 <text class="t" x="84" y="945" textLength="670.8" lengthAdjust="spacing" xml:space="preserve">   TYPESCRIPT        |########################################################|  45.4%</text>
@@ -200,11 +200,11 @@
 <text class="t" x="84" y="1098" textLength="717.6" lengthAdjust="spacing" xml:space="preserve">5. ACTIVITY LOG, LAST 52 WEEKS                          .=NONE  :=LOW  +=MED  #=HIGH  @=PEAK</text>
 <text class="t" x="84" y="1115" textLength="491.4" lengthAdjust="spacing" xml:space="preserve">            JAN  FEB MAR APR MAY  JUN JUL AUG  SEP OCT  NOV DEC</text>
 <text class="t" x="84" y="1132" textLength="483.6" lengthAdjust="spacing" xml:space="preserve">   SUN   .............:...#..#+...........#..:...@.@@.......+.</text>
-<text class="t" x="84" y="1149" textLength="483.6" lengthAdjust="spacing" xml:space="preserve">   MON   ................::.:+............#++..#.@#@@.......+:</text>
-<text class="t" x="84" y="1166" textLength="475.8" lengthAdjust="spacing" xml:space="preserve">   TUE   ................+:.:...#.........:#.#.@.#.@#..:....:</text>
+<text class="t" x="84" y="1149" textLength="483.6" lengthAdjust="spacing" xml:space="preserve">   MON   ................::.:+............##+..#.@#@@.......++</text>
+<text class="t" x="84" y="1166" textLength="475.8" lengthAdjust="spacing" xml:space="preserve">   TUE   ................+:.:...#.........:#.#.@.#.@#..+....+</text>
 <text class="t" x="84" y="1183" textLength="475.8" lengthAdjust="spacing" xml:space="preserve">   WED   ................#:.:.:............+.+.#.#.#:...+....</text>
-<text class="t" x="84" y="1200" textLength="475.8" lengthAdjust="spacing" xml:space="preserve">   THU   .............+..#+.@.+......:#...:+..:#:+@#.........</text>
+<text class="t" x="84" y="1200" textLength="475.8" lengthAdjust="spacing" xml:space="preserve">   THU   .............+..#+.@.+......:#...++..:#:+@#.........</text>
 <text class="t" x="84" y="1217" textLength="475.8" lengthAdjust="spacing" xml:space="preserve">   FRI   ................+..#.:.......:...:.#.....@+.........</text>
-<text class="t" x="84" y="1234" textLength="475.8" lengthAdjust="spacing" xml:space="preserve">   SAT   ..............+.+..@............##.#...#.#:.....:.#.</text>
+<text class="t" x="84" y="1234" textLength="475.8" lengthAdjust="spacing" xml:space="preserve">   SAT   ..............+.#..@:...........##.#...#.#:.....:.#.</text>
 <text class="t" x="84" y="1268" textLength="468.0" lengthAdjust="spacing" xml:space="preserve">                                       *** END OF REPORT ***</text>
 </g></g></svg>
