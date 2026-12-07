@@ -24,11 +24,13 @@ W = 880
 HERO = "RYASRK"
 CLASS = "ML SORCERER"
 SUBTITLE = "THE MACHINE LEARNING CHRONICLES"
+# Each inner list is one page of the dialog box (max 4 lines, 54 characters each).
 DIALOG = [
-    "WELCOME, TRAVELER! I AM RYAS, A SORCERER",
-    "OF MACHINE LEARNING. I FORGE NEURAL NETS,",
-    "TAME GPUS WITH HAND-WRITTEN PTX, AND",
-    "SUMMON AI AGENTS. MY QUESTS AWAIT BELOW.",
+    ["WELCOME, TRAVELER! I AM RYAS,", "A SORCERER OF MACHINE LEARNING."],
+    ["BY DAY I TRAIN NEURAL NETS TO SEE, READ", "AND REASON: COMPUTER VISION, NLP AND", "LARGE LANGUAGE MODELS."],
+    ["BY NIGHT I TAME GPUS WITH HAND-WRITTEN PTX,", "SQUEEZING EVERY LAST TOKEN PER SECOND", "OUT OF LLM INFERENCE."],
+    ["LATELY I HAVE BEEN SUMMONING AI AGENTS", "THAT PLAN, WRITE AND BUILD ALONGSIDE ME."],
+    ["MY QUESTS AWAIT BELOW. CHOOSE WISELY,", "AND MAY YOUR LOSS ALWAYS CONVERGE!"],
 ]
 EQUIPMENT = [
     ("WEAPON", "PYTORCH"),
@@ -407,25 +409,87 @@ def scene_title(u):
 
 
 def scene_dialog(grid):
+    """A dialog box that streams several pages in a loop, typewriter style.
+
+    Pure CSS: each line, cursor and page gets its own keyframes on one shared
+    cycle. Without animation support only the first page is shown, fully typed.
+    """
     h = 172
-    b = [window(10, 10, W - 20, h - 24)]
+    cps, hold, gap, start = 0.045, 2.4, 0.35, 0.5  # seconds per char, page hold, line gap, intro
+    x0, y0, lh = 176, 62, 22
+
+    # timeline
+    pages, t = [], start
+    for lines in DIALOG:
+        p = {"start": t, "lines": []}
+        for line in lines:
+            dur = len(line) * cps
+            p["lines"].append((line, t, t + dur))
+            t += dur + gap
+        p["typed"] = t - gap
+        t = p["typed"] + hold
+        p["end"] = t
+        pages.append(p)
+    total = t
+    pct = lambda sec: f"{100 * sec / total:.3f}%"  # noqa: E731
+
+    css, b = [], [window(10, 10, W - 20, h - 24)]
     b.append('<rect x="32" y="32" width="122" height="112" fill="url(#stage)"/>')
     b.append(sprite_svg(grid, 28, 38, 6, rows=range(0, 18), cols=range(0, 21)))
+    # talking mouth: visible only while a line is typing
+    talk = ["0%{opacity:0;animation-timing-function:step-end}"]
+    for p in pages:
+        for _, s0, s1 in p["lines"]:
+            talk.append(f"{pct(s0)}{{opacity:1;animation-timing-function:step-end}}{pct(s1)}{{opacity:0;animation-timing-function:step-end}}")
+    css.append("@keyframes talk{" + "".join(talk) + "}")
+    b.append(
+        f'<g style="opacity:0;animation:talk {total:.2f}s infinite"><rect class="chat" x="76" y="110" width="6" height="6" fill="#8a2f3a"/></g>'
+    )
     b.append('<rect x="32" y="32" width="122" height="112" fill="none" stroke="#f4f6ff" stroke-width="2"/>')
-    b.append(text("RYAS", 176, 32, 2, "#ffd34d"))
-    t0 = 0.6
-    for i, line in enumerate(DIALOG):
-        y = 62 + i * 22
-        n = len(line)
-        dur = n * 0.035
-        b.append(
-            f'<clipPath id="tl{i}"><rect class="type" style="animation-duration:{dur:.2f}s;animation-delay:{t0:.2f}s;'
-            f'animation-timing-function:steps({n})" x="176" y="{y - 2}" width="{tw(line, 2) + 4}" height="20"/></clipPath>'
+    b.append(text("RYAS", x0, 32, 2, "#ffd34d"))
+
+    k = 0
+    for pi, p in enumerate(pages):
+        css.append(
+            f"@keyframes pg{pi}{{0%{{opacity:0;animation-timing-function:step-end}}"
+            f"{pct(p['start'])}{{opacity:1;animation-timing-function:step-end}}"
+            f"{pct(p['end'] - 0.001)}{{opacity:0;animation-timing-function:step-end}}100%{{opacity:0}}}}"
         )
-        b.append(f'<g clip-path="url(#tl{i})">{text(line, 176, y, 2)}</g>')
-        t0 += dur + 0.15
-    b.append(text("}", W - 48, h - 44, 2, "#ffd34d", cls="blink"))
-    return svg(h, "".join(b))
+        b.append(f'<g style="opacity:{1 if pi == 0 else 0};animation:pg{pi} {total:.2f}s infinite">')
+        for li, (line, s0, s1) in enumerate(p["lines"]):
+            n, y = len(line), y0 + li * lh
+            width = n * 12
+            nxt = p["lines"][li + 1][1] if li + 1 < len(p["lines"]) else p["end"]
+            css.append(
+                f"@keyframes ty{k}{{0%{{transform:scaleX(0);animation-timing-function:step-end}}"
+                f"{pct(s0)}{{transform:scaleX(0);animation-timing-function:steps({n},end)}}"
+                f"{pct(s1)}{{transform:scaleX(1)}}100%{{transform:scaleX(1)}}}}"
+            )
+            css.append(
+                f"@keyframes cu{k}{{0%{{opacity:0;transform:translateX(0);animation-timing-function:step-end}}"
+                f"{pct(s0)}{{opacity:1;transform:translateX(0);animation-timing-function:steps({n},end)}}"
+                f"{pct(s1)}{{opacity:1;transform:translateX({width}px);animation-timing-function:step-end}}"
+                f"{pct(nxt - 0.001)}{{opacity:0;transform:translateX({width}px)}}100%{{opacity:0}}}}"
+            )
+            b.append(
+                f'<clipPath id="tl{k}"><rect style="transform-box:fill-box;transform-origin:left center;'
+                f'animation:ty{k} {total:.2f}s infinite" x="{x0}" y="{y - 2}" width="{width + 2}" height="20"/></clipPath>'
+            )
+            b.append(f'<g clip-path="url(#tl{k})">{text(line, x0, y, 2)}</g>')
+            b.append(
+                f'<g style="opacity:0;animation:cu{k} {total:.2f}s infinite">'
+                f'<rect class="blink" x="{x0 + 2}" y="{y}" width="8" height="14" fill="#9fe8ff"/></g>'
+            )
+            k += 1
+        b.append("</g>")
+    # "more" arrow: only while a fully typed page is on hold
+    arrow = ["0%{opacity:0;animation-timing-function:step-end}"]
+    for p in pages:
+        arrow.append(f"{pct(p['typed'])}{{opacity:1;animation-timing-function:step-end}}{pct(p['end'] - 0.001)}{{opacity:0;animation-timing-function:step-end}}")
+    css.append("@keyframes more{" + "".join(arrow) + "}")
+    b.append(f'<g style="animation:more {total:.2f}s infinite">{text("}", W - 48, h - 44, 2, "#ffd34d", cls="blink")}</g>')
+    css.append(".chat{animation:chat .16s steps(1) infinite}@keyframes chat{50%{opacity:0}}")
+    return svg(h, "<style>" + "".join(css) + "</style>" + "".join(b))
 
 
 def scene_status(u, grid):
